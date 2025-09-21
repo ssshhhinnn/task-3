@@ -8,10 +8,8 @@
 </head>
 <body>
 
-  <!-- Title with ID -->
   <h1 id="grades-title">Student Grades</h1>
 
-  <!-- Table -->
   <table>
     <thead>
       <tr>
@@ -44,7 +42,33 @@
     </tbody>
   </table>
 
-  <!-- Feedback Form -->
   <h2>Feedback Form</h2>
 
-  <form id="feedback-for
+  <form id="feedback-form" class="form-container" action="#" method="post" novalidate>
+    <label for="name">Name:</label>
+    <input id="name" name="name" type="text" placeholder="Your name">
+
+    <label for="email">Email:</label>
+    <input id="email" name="email" type="email" placeholder="you@example.com">
+
+    <label for="role">Role:</label>
+    <select id="role" name="role">
+      <option value="student">Student</option>
+      <option value="teacher">Teacher</option>
+      <option value="other">Other</option>
+    </select>
+
+    <fieldset class="radio-group">
+      <legend>Do you like this course?</legend>
+      <label><input type="radio" name="like" value="yes" checked> Yes</label>
+      <label><input type="radio" name="like" value="no"> No</label>
+    </fieldset>
+
+    <label for="comments">Comments:</label>
+    <textarea id="comments" name="comments" rows="5" placeholder="Your feedback..."></textarea>
+
+    <button type="submit" class="btn-submit">Submit</button>
+  </form>
+
+</body>
+</html>
