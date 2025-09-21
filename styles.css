@@ -1,0 +1,92 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #fafafa;
+  color: #222;
+  margin: 20px;
+}
+
+#grades-title {
+  text-align: center;
+  color: #333;
+  margin-bottom: 16px;
+}
+
+table {
+  width: 85%;
+  margin: 0 auto 24px auto;
+  border-collapse: collapse;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.03);
+}
+
+th, td {
+  border: 1px solid #cfcfcf;
+  padding: 12px 14px;
+  text-align: center;
+}
+
+thead th {
+  background: #333;
+  color: white;
+}
+
+tbody tr:nth-child(even) {
+  background: #f7f7f7;
+}
+
+.highlight-row {
+  background: #fff0d9 !important;
+}
+
+.form-container {
+  width: 360px;
+  margin: 20px auto 60px auto;
+  padding: 18px;
+  background: white;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+.form-container label {
+  display: block;
+  font-weight: 700;
+  margin-top: 10px;
+}
+
+.form-container input[type="text"],
+.form-container input[type="email"],
+.form-container select,
+.form-container textarea {
+  width: 100%;
+  padding: 8px 10px;
+  margin-top: 6px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.radio-group {
+  margin-top: 10px;
+  border: none;
+  padding: 0;
+}
+
+.radio-group label {
+  display: inline-block;
+  margin-right: 12px;
+  font-weight: 400;
+}
+
+.btn-submit {
+  display: inline-block;
+  margin-top: 14px;
+  background: #333;
+  color: white;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-submi
